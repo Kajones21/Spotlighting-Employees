@@ -13,6 +13,16 @@ Fostering a culture of appreciation is vital to maintaining high employee morale
 * Notes can be sent in individualized form as either a Teams message or an email
 * Displaying the notes on the home page is optional
 
+## SharePoint List
+1. SenderPerson (people column)
+2. Recipients (people column)
+3. AwardType (Choice column)
+4. MessageFormat (Choice column)
+5. IncludeinShoutOutPage (Choice column; Yes/No)
+6. Status (Choice column)
+7. PostDate
+8. Unit (Choice column) 
+
 ## Power Apps
 
 ### Appreciation Gallery Screen
